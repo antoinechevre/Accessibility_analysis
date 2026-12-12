@@ -643,6 +643,7 @@ def osm_pbf_creator(
 DEPARTEMENTS_OSMFR = {
     "22": ("bretagne", "cotes_d_armor"),
     "44": ("pays_de_la_loire", "loire_atlantique"),
+    "95": ("ile_de_france", "val_d_oise"),
 }
 
 
